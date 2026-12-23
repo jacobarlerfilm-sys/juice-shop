@@ -262,6 +262,9 @@
     "ts-node": "^10.8.0",
     "typescript": "~4.6.0"
   },
+  "overrides": {
+    "tough-cookie@2.5.0": "https://npm.aikido.io/30a2ed3d6626abe937554/tough-cookie@2.5.0-aikido.1"
+  },
   "engines": {
     "node": "18 - 21"
   },
