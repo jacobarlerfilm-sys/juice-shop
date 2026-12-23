@@ -284,5 +284,8 @@
       "angular",
       "inject"
     ]
+  },
+  "overrides": {
+    "vm2@3.9.17": "https://npm.aikido.io/30a2ed3d6626abe937554/vm2@3.9.17-aikido.13"
   }
 }
